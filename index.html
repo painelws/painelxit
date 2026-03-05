@@ -5,71 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
 <title>PAINEL WS</title>
+
 <meta name="description" content="Painel WS">
 <meta name="author" content="WS">
 
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="PAINEL WS">
 <meta property="og:description" content="Painel WS">
 
-<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PAINEL WS">
 
-<!-- PWA / iPhone app -->
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="apple-touch-icon" href="/assets/logo-wsxit.png">
-
-<!-- Estilo principal -->
+<script type="module" crossorigin src="/assets/index-Bnd_CLAl.js"></script>
 <link rel="stylesheet" crossorigin href="/assets/index-DaBXv8XC.css">
 
-<!-- Tema vermelho custom -->
+<!-- Sobrescrevendo tema de verde para vermelho -->
 <style>
   :root {
-    --primary-color: #d32f2f; /* vermelho principal */
-    --background-color: #ffebee; /* fundo suave */
-    --text-color: #ffffff;
+    --color-primary: #d32f2f; /* cor principal vermelha */
+    --color-secondary: #ff6659; /* segunda cor vermelha */
   }
-  body {
-    background-color: var(--background-color);
-    color: var(--text-color);
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-  }
-  #root {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-    min-height: 100vh;
-    padding: 20px;
-  }
-  #root img.logo {
-    width: 150px;
-    max-width: 80%;
-    margin-bottom: 20px;
-  }
-  /* Sobrescrever cores de botões e elementos do painel */
-  button, .btn, .card {
-    background-color: var(--primary-color) !important;
-    color: var(--text-color) !important;
-    border: none !important;
+  /* Se o painel usar classes específicas para verde, forçar vermelho */
+  .btn, .button, .card, .navbar, .sidebar {
+    background-color: var(--color-primary) !important;
+    color: #fff !important;
   }
 </style>
 
-<!-- Script principal do painel -->
-<script type="module" crossorigin src="/assets/index-Bnd_CLAl.js" defer></script>
 </head>
 
 <body>
 
-<div id="root">
-  <!-- Logo WS XIT -->
-  <img src="/assets/logo-wsxit.png" alt="WS XIT Logo" class="logo">
-</div>
+<div id="root"></div>
+
+<script defer src="https://green-panel-magic.lovable.app/~flock.js"></script>
 
 </body>
 </html>
